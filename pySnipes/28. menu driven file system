@@ -50,7 +50,10 @@ while True:
                 print("Please Try Again!")
                 break
             break
-            
+    
+    elif ch == 4:
+        while True:
+            print("\nOpening file Editing menu: ")
 
     else:
         print("\nInvalid choice....")
