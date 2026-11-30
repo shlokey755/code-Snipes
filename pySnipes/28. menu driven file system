@@ -55,7 +55,8 @@ while True:
         while True:
             print("\nOpening file Editing menu:\n")
             print("1. write()")
-            
+            print("2. writeline()")
+            print("3. writelines()")
 
     else:
         print("\nInvalid choice....")
