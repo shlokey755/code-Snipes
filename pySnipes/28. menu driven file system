@@ -58,6 +58,8 @@ while True:
             print("2. writeline()")
             print("3. writelines()")
 
+            nig = int(input("Enter your choice: "))
+
     else:
         print("\nInvalid choice....")
         print("\nForce closing the file system")
