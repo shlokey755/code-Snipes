@@ -59,6 +59,14 @@ while True:
             print("3. writelines()")
 
             nig = int(input("Enter your choice: "))
+            if nig == 1:
+                pass
+            elif nig == 2:
+                pass
+            elif nig == 3:
+                pass
+            else:
+                pass
 
     else:
         print("\nInvalid choice....")
